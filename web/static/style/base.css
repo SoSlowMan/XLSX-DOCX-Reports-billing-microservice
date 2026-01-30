@@ -1,0 +1,22 @@
+html {
+    overflow: hidden;
+}
+
+.ul-list {
+    overflow-y: auto;
+    overflow-x: clip;
+    max-height: -webkit-fill-available;
+}
+
+.column .box {
+    height: 60vh;
+}
+
+a {
+    color: #ebfffc;
+}
+
+a.navbar-item:hover {
+    background-color: #363636!important;
+    color: #fafafa!important;
+}

@@ -1,0 +1,88 @@
+laredoute_mcs0177127941:
+  name: Laredoute
+  discount: 8
+  template_name: laredoute
+  order_num: '1'
+  contract_num: '010166-11/19SAPCN2'
+  contract_date: '«01» декабря 2019г.'
+1c_mcs7028153607:
+  name: 1С
+bitservice_mcs4530799342:
+  name: БитСервис
+logixpro-mcs7333565311:
+  name: LogixPro
+23.lr_mcs2519179119:
+  name: LR
+tenant_17_mcs0072820941:
+  name: tenant 17
+loreal_mcs6215993082:
+  name: Loreal
+  discount: 8
+  template_name: loreal
+  order_num: '1'
+  contract_num: '001506-05/20SUP_SUPP'
+  contract_date: '27.11.2020'
+mir_y_mcs1536884533:
+  name: Орион (Мир Упаковки)
+  discount: 8
+  template_name: orion
+  order_num: '1'
+  contract_num: '№3512-0622/RND_CLD'
+  contract_date: '01.08.2022'
+prada_kz_mcs5542665585:
+  name: Прада KZ
+  discount: 8
+  template_name: pradakz
+  order_num: '1'
+  contract_num: '№3376-0522/RND_CLD'
+  contract_date: '01.05.2022г.'
+prada_mcs7278222119:
+  name: Прада Рус
+  discount: 8
+  template_name: prada
+  order_num: '1'
+  contract_num: '№3375-0522/RND_CLD'
+  contract_date: '01.05.2022'
+rusagro_mcs3831683016:
+  name: РусАгро
+  discount: 5
+  nds_client: True
+  template_name: rusagro
+sap_20_mcs7134130103:
+  name: SAP
+  discount: 15
+  nds_client: True
+  template_name: sap
+  order_num: '1'
+bi_mcs1803547969:
+  name: BI
+  discount: 15
+  nds_client: True
+  template_name: bi
+bridgestone_mcs1187439520:
+  name: Bridgestone
+  discount: 8
+  template_name: bmsng
+  contract_num: '№3377-0522/RND_CLD'
+  contract_date: '01.05.2022'
+  order_num: '1'
+ecol_19_mcs8331925510:
+  name: Эколайф
+  discount: 8
+  template_name: ecolife
+  order_num: '1'
+  contract_num: '№3516-0622/RND_CLD'
+  contract_date: '01.07.2022 г.'
+epm_mcs6234296359:
+  name: EPM
+  discount: 15
+  nds_client: True
+  template_name: epm
+  order_num: '1'
+geox_mcs5606557780:
+  name: Geox
+  discount: 8
+  template_name: geox
+  order_num: '№1'
+  contract_num: '3411-0522/RND_CLD'
+  contract_date: '01.05.2022'

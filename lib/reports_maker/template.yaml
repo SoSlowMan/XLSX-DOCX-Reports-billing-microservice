@@ -1,0 +1,63 @@
+laredoute:
+  name: LaRedoute
+  company_name: 'ООО «Ла Редут Рус»'
+  job_name: 'Генеральный директор'
+  director_name: 'Гусев И.Г.'
+loreal:
+  name: Loreal
+  company_name: 'АО «Л’Ореаль»'
+  job_name: 'Финансовый директор'
+  director_name: 'Юлиус Грашко'
+  add_agree_num: '№4'
+orion:
+  name: Орион
+  company_name: 'ООО «Орион»'
+  job_name: 'Генеральный директор'
+  director_name: 'Кутьин А.В.'
+pradakz:
+  name: Прада-KZ
+  company_name: 'ТОО «Прада Казахстан»'
+  job_name: 'Директор'
+  director_name: 'Зенковская В.В.'
+  add_agree_num: '№1'
+prada:
+  name: Прада Рус
+  company_name: 'ООО «Прада Рус»'
+  job_name: 'Генеральный директор'
+  director_name: 'Зенковская В.В.'
+rusagro:
+  name: РусАгро
+sap:
+  name: SAP
+bi:
+  name: BI
+ecolife:
+  name: Эколайф
+  company_name: 'ООО «ЭКОЛАЙФ»'
+  job_name: 'Генеральный директор'
+  director_name: 'Т.А. Затравина'
+epm:
+  name: EPM
+geox:
+  name: Geox
+  company_name: 'ООО «Геокс Рус» / GEOX Rus LLC'
+  job_name: 'Генеральный директор / General Director'
+  director_name: '                                 /Шувалов С.В.\n_______________ S.V. Shuvalov/'
+bmsng:
+  name: БМСНГ
+  company_name: 'ООО «БМСНГ»'
+  job_name: 'Представитель по доверенности'
+  director_name: 'Абрамов А. А.'
+
+bridgestone:
+  name: Bridgestone
+1c:
+  name: 1С
+bitservice:
+  name: БитСервис
+logixpro:
+  name: LogixPro
+23.lr:
+  name: LR
+tenant_17:
+  name: tenant 17

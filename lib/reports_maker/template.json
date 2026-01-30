@@ -1,0 +1,23 @@
+{
+    "period_eng": "Отчёт за период / Reporting period:\nc / from {} по / till {}",
+    "period": "Отчёт за период: с {} по {}",
+    "add_aggr": "\nпо Дополнительному Соглашению №{}",
+    "contract_eng": "\nк Договору № / to Agreement \nNo. {} от / dated {}",
+    "contract": "\nК Договору {} от {}",
+    "issue_date_eng": "Дата составления / Date of issue: {}\nОтчёт сформирован на основе данных Компании. / The Report is generated on the basis of the Company’s data.",
+    "issue_date": "дата составления: {}\nотчёт сформирован на основе данных\nКомпании",
+    "eng_columns": ["№\nNo.", "Период\n(мм/гг)\nPeriod\n(mm/yy)", "№ зак.\nOrder No.", "Наименование\nDescription", "Стоимость (руб.)\nCost(RUB)"],
+    "columns": ["№", "Период\n(мм/гг.)", "№ зак.", "Наименование", "Стоимость (руб.)"],
+    "columns_short": ["№", "Период\n(мм/гг.)", "Наименование", "Стоимость (руб.)"],
+    "total": "\nИтоговая стоимость Услуг Компании составила ",
+    "total_rub_kop": " ({}) рублей {} копеек, в том числе НДС (20%) ",
+    "total_rub": " ({}) рублей, в том числе НДС (20%) ",
+    "total_eng": "\n\nThe total cost of Company's services is ",
+    "geox_director": "                                 /Шувалов С.В.\n_______________ S.V. Shuvalov/",
+    "company_eng": "\n\n\nКомпания / The Company\n",
+    "company": "\n\n\nКомпания\n",
+    "korus_sign_eng": "Генеральный директор / General Director\nООО «КОРУС Консалтинг ВМ» /\nKORUS Consulting BM LLC\n",
+    "korus_director_eng": "\n                                 /Кочанов Д.А.\n_______________ D.A. Kochanov/",
+    "korus_director": "Генеральный директор\nООО «КОРУС Консалтинг ВМ»\n",
+    "korus_sign": "\n_______________ / Кочанов Д.А./"
+}

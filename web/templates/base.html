@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <link rel="icon" href="{{ url_for('static',filename='img/icon/favicon.ico') }}">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>VK-bills-maker</title>
+    <!-- JQuery -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <script src="https://ajax.googleapis.com/ajax/libs/jqueryui/1.11.4/jquery-ui.min.js"></script>
+
+    <!--    http://elrumordelaluz.github.io/csshake/-->
+    <link rel="stylesheet" type="text/css" href="https://csshake.surge.sh/csshake.min.css">
+
+    <!--JS-->
+    <!-- SocketIO -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/socket.io/4.5.3/socket.io.min.js"
+            integrity="sha512-GtM/5c/Ie0lStj6QwEG0HkpMQuGr9vrOAgFD4nNmImviyZvsJxN7TYU7b+R7Kthob0zFBUpuxfl3R3Mn1qekTw=="
+            crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <!-- Alertify   -->
+    <script src="//cdn.jsdelivr.net/npm/alertifyjs@1.13.1/build/alertify.min.js"></script>
+
+
+    <!-- Own scripts   -->
+    <script src="{{ url_for('static',filename='js/main.js') }}"></script>
+
+    <!-- CSS -->
+    <!--  Alertify  -->
+    <link rel="stylesheet" href="//cdn.jsdelivr.net/npm/alertifyjs@1.13.1/build/css/alertify.min.css"/>
+    <link rel="stylesheet" href="//cdn.jsdelivr.net/npm/alertifyjs@1.13.1/build/css/themes/default.min.css"/>
+    <!--  Bulma  -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@0.9.4/css/bulma.min.css">
+    <!--  Bootstrap - icons  -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.3/font/bootstrap-icons.css">
+    <!--  Own styles  -->
+    <link rel="stylesheet" type="text/css" href="{{ url_for('static',filename='/style/base.css') }}">
+</head>
+<body class="has-background-grey hero is-fullheight is-family-monospace">
+
+{% include "modal_changelog.html" %}
+
+<header>
+    <div class="has-background-dark is-flex">
+        <div class="navbar-brand ml-4">
+            <img class="shake" src="{{ url_for('static',filename='img/WhiteLogo.svg') }}" style="height: 50px;">
+        </div>
+        <div id="navbarBasicExample" class="navbar-menu">
+            <div class="navbar-start">
+                <div class="navbar-item has-text-grey-lighter has-text-weight-bold is-unselectable">
+                    VK-bills-maker
+                </div>
+            </div>
+            <div class="navbar-end">
+                <a class="navbar-item has-text-danger has-text-weight-bold"
+                   href="https://confluence.korusconsulting.ru/x/RdNgDw" target="_blank">
+                    Confluence
+                </a>
+                <a class="navbar-item has-text-danger has-text-weight-bold js-modal-trigger" data-target="change-modal">
+                    What's new?
+                </a>
+
+                {% if session.get('username') %}
+                <a class="navbar-item has-text-danger has-text-weight-bold ml-3" href="/logout">
+                    Logout
+                </a>
+                {% endif %}
+            </div>
+        </div>
+    </div>
+</header>
+<main>
+    <div class="hero is-align-items-center">
+        {% block content %}{% endblock %}
+    </div>
+</main>
+<footer>
+</footer>
+</body>
+
+
+<!-- Notificator -->
+{% with message = get_flashed_messages(with_categories=true) %}
+{% if message %}
+<div>
+    {% for category, msg in message %}
+    {% if category == 'error' %}
+    <script>alertify.error("{{msg}}");</script>
+    {% elif category == 'success' %}
+    <script>alertify.success("{{msg}}");</script>
+    {% elif category == 'warning' %}
+    <script>alertify.warning("{{msg}}");</script>
+    {% else %}
+    <script>alertify.notify("{{msg}}", 'custom', 4)</script>
+    {% endif %}
+    {% endfor %}
+</div>
+{% endif %}
+{% endwith %}
+</html>

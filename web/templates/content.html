@@ -1,0 +1,84 @@
+{% extends "base.html" %}
+{% block content %}
+
+<div class="hero-body">
+    <div class="columns is-multiline">
+        <div class="column {%if session['validate']%}is-one-third{%endif%}" id="input_column">
+            <div class="box has-background-grey-light">
+                <form method="POST" enctype="multipart/form-data" novalidate>
+                    {{form.hidden_tag()}}
+                    <div class="file has-name is-boxed is-danger is-fullwidth mb-2">
+                        <label class="file-label">
+                            {{form.file(class="file-input")}}
+                            <span class="file-cta">
+                                <span>Choose a file...</span>
+                            </span>
+                            <span class="file-name" id="slcFileName">
+                                    {{file_name}}
+                                </span>
+                        </label>
+                    </div>
+                    <div class="mb-5">
+                        <p class="title is-size-6">
+                            Please input *.xlsx or *.zip
+                        </p>
+                    </div>
+                    <div class="has-text-centered">
+                        {{form.submit(class="button is-danger is-fullwidth", type="submit")}}
+                    </div>
+                    {%if form.errors%}
+                    <p class="has-text-danger is-6">
+                        {{form.errors}}
+                    </p>
+                    {%endif%}
+                </form>
+                <div class="has-text-centered mt-3">
+                    <button class="button is-danger is-fullwidth" onclick="generate(event)" {%if not
+                            tenantes%}disabled{%endif%}>
+                        Generate reports
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        {%if tenantes%}
+        <div class="column is-one-third">
+            <div class="box has-background-grey-light" style="min-width: 300px">
+                <p class="has-text-weight-bold is-size-5">
+                    Total tenantes: <span class="has-text-danger">{{tenantes|length}}</span>
+                </p>
+                <p class="is-6 mt-3 mb-2">
+                    <i class="bi bi-file-earmark-word-fill"></i>
+                    - doc report of a tenant is available
+                </p>
+                <div class="content ul-list" id="tenantes-list" style="margin-bottom: 120px">
+                    <ul class="mt-0">
+                        {%for item in tenantes%}
+                        <li>
+                            {{item['name']}}
+                            {%if item['report']%}
+                            <i class="bi bi-file-earmark-word-fill ml-3"></i>
+                            {%endif%}
+                        </li>
+                        {%endfor%}
+                    </ul>
+                </div>
+            </div>
+        </div>
+        {%endif%}
+
+        <div class="column is-one-third is-hidden" id="out_box">
+            <div class="box has-background-grey-light">
+                <p id="reports_total_created" class="has-text-weight-bold is-size-5">
+                    <span id="output_title">Generating...</span>
+                    <span id="generated_reports_count" class="has-text-danger"></span>
+                </p>
+                <div id="reports_list" class="content mb-5 mt-3 ul-list">
+                    <ul></ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+{% endblock %}

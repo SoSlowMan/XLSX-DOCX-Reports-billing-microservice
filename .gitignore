@@ -1,0 +1,12 @@
+/.idea
+/source_data/
+/output.xlsx
+/~$output.xlsx
+.venv
+__pycache__
+*.pyc
+/lib/output_reports/
+/source_data2/
+/results/
+/web/config.yaml
+/upload/

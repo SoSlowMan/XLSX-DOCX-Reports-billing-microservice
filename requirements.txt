@@ -1,0 +1,16 @@
+--extra-index-url https://pypi.python.org/simple/
+
+xlsxwriter==3.0.7
+openpyxl==3.1.0
+python-docx==0.8.11
+PyYAML==6.0
+num_to_rus==1.1.0
+inflect==6.0.2
+Flask==2.2.3
+waitress==2.1.2
+Werkzeug==2.2.3
+WTForms==3.0.1
+Flask-WTF==1.1.1
+flask_socketio==5.3.3
+requests==2.29.0
+Markdown==3.4.3
